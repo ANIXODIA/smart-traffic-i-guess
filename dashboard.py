@@ -14,7 +14,8 @@ FASE_WARNA = {"A_HIJAU": "#22c55e", "A_KUNING": "#facc15", "MERAH_KE_B": "#ef444
 CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap');
-html, body, [class*="st-"], .stApp {font-family:'Barlow','Segoe UI',sans-serif;}
+html, body, .stApp, .stApp p, .stApp label, .stApp button, .stApp input {font-family:'Barlow','Segoe UI',sans-serif;}
+[data-testid="stIconMaterial"], .material-icons, [class*="material-symbols"] {font-family:'Material Symbols Rounded','Material Icons' !important;}
 .stApp {background:linear-gradient(180deg,#0b0f14 0%,#151a21 60%,#0f1318 100%);}
 .block-container {padding-top:2rem; max-width:1250px;}
 header[data-testid="stHeader"] {background:transparent;}
